@@ -1,0 +1,29 @@
+ME 4 NT Diaphragm pump
+Technical data
+Item number	20731000
+Max. pumping speed 50 Hz	4 m³/h
+Max. pumping speed 60 Hz	2.6 cfm
+Ultimate vacuum	70 mbar
+Ultimate vacuum in torr	52 torr
+Number of heads	2
+Number of stages	1
+Lower ambient temperature (operation)	10 °C
+Upper ambient temperature (operation)	40 °C
+Lower ambient temperature (storage)	-10 °C
+Upper ambient temperature (storage)	60 °C
+Max. outlet pressure (abs.)	2 bar
+Inlet connection	Hose nozzle DN 8-10 mm
+Outlet connection	2 x G1/4"
+Rated motor power	0.18 kW
+Rated motor speed at 50/60 Hz	1500/1800 min⁻¹
+Protection class IEC 60529	IP 40
+Dimension L in mm	245 mm
+Dimension W in mm	239 mm
+Dimension H in mm	198 mm
+Weight	11.0 kg
+Noise (sound pressure level) in dBA at 50 Hz or 1500 rpm/62% (VARIO)/1500 rpm (VARIO-SP)/12500 Upm (VACUU·PURE®)	45 dBA
+ATEX conformity	II 3/- G Ex h IIC T3 Gc X Internal Atm. only
+NRTL certification	Yes
+Items supplied	Pump completely mounted, ready for use, silencer, hose nozzle, with manual.
+Rated mains voltage range 1	230 V
+Mains frequency 1	50-60 Hz

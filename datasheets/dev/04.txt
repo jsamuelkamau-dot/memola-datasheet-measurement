@@ -1,0 +1,34 @@
+Unichiller 025 Chiller / Recirculating Cooler
+General & Temperature Control
+Temperature range	-10...40 °C
+Temperature stability	±0,5 K
+Controller	Pilot ONE
+Safety class	I / NFL
+Protection class	IP20
+Dimensions (W x D x H)	460 x 590 x 743 mm
+Weight, net	57 kg
+Heating / cooling capacity
+Cooling capacity
+15	2,5
+0	2
+-10	1,2
+°C	kW
+Refrigeration machine	air-cooled, CFC- and HCFC-free
+Refrigerant 1st stage	R-449A (A1, H280)
+Refrigerant quantity 1st stage	0,5 kg
+Circulation pump
+Delivery capacity pressure pump max.	29 l/min; 1 bar
+Pump connection	G3/4 AG male
+Pump speed adjustable	Yes
+Pump type	Immersion pump
+Pump characteristics	Pressure pump, variable speed
+Connections
+External sensor connection	Pt100
+Interface digital	Ethernet, USB (Host u. Device), RS232
+Operating data
+Permissible ambient temperature	5...40 °C
+Sound pressure level	64 dB(A)
+Filling volume min.	3,8 l
+Expansion volume	1,7 l
+Power supply	220-240V 1~ 50Hz
+Current consumption max.	9 A

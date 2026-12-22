@@ -1,0 +1,66 @@
+EM3313T 10HP, 1768RPM, 3PH, 60HZ, 215T, 3738M, OPSB, F1
+Specs
+Catalog Number	EM3313T
+Enclosure	OPSB
+Frame	215T
+Frame Material	Steel
+Frequency	60.00 Hz
+Motor Letter Type	Three Phase
+Output @ Frequency	10.000 HP @ 60 HZ
+Phase	3
+Synchronous Speed @ Frequency	1800 RPM @ 60 HZ
+Voltage @ Frequency	460.0 V @ 60 HZ 230.0 V @ 60 HZ
+Haz Area Class and Group	None
+Haz Area Division	Not Applicable
+Agency Approvals	CURUSEEV NEMA PREMIUM NEMA PREMIUM (OLD LOGO)
+Ambient Temperature	40 °C
+Auxiliary Box	NO AUXILLARY BOX
+Auxiliary Box Lead Termination	None
+Base Indicator	Rigid
+Bearing Grease Type	Polyrex EM (-20F +300F)
+Blower	None
+Current @ Voltage	12.700 A @ 460.0 V 25.400 A @ 230.0 V
+Design Code	B
+Drip Cover	No Drip Cover
+Duty Rating	CONT
+Efficiency @ 100% Load	91.7 %
+Electrically Isolated Bearing	Not Electrically Isolated
+Feedback Device	NO FEEDBACK
+High Voltage Full Load Amps	12.7 a
+Front Face Code	Standard
+Front Shaft Indicator	None
+Heater Indicator	No Heater
+Insulation Class	F
+Inverter Code	Inverter Ready
+KVA Code	H
+Lifting Lugs	Standard Lifting Lugs
+Locked Bearing Indicator	No Locked Bearing
+Motor Lead Exit	Ko Box
+Motor Lead Termination	Flying Leads
+Motor Lead Quantity/Wire Size	9 @ 14 AWG
+Motor Type	3738M
+Mounting Arrangement	F1
+Number of Poles	4
+Overall Length	17.45 IN
+Power Factor	81
+Product Family	General Purpose
+Pulley End Bearing Type	Ball
+Pulley Face Code	Standard
+Pulley Shaft Indicator	Standard
+Rodent Screen	None
+RoHS Status	ROHS COMPLIANT
+Service Factor	1.15
+Shaft Diameter	1.375 IN
+Shaft Extension Location	Pulley End
+Shaft Ground Indicator	No Shaft Grounding
+Shaft Rotation	Reversible
+Shaft Slinger Indicator	No Slinger
+Speed	1768 rpm
+Speed Code	Single Speed
+Motor Standards	NEMA
+Starting Method	Direct on line
+Thermal Device - Bearing	None
+Thermal Device - Winding	None
+Vibration Sensor Indicator	No Vibration Sensor
+Winding Thermal 1	None
+Winding Thermal 2	None

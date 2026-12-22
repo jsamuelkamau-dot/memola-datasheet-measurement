@@ -1,0 +1,70 @@
+Solenoid valve, EV220B, Function: NC, NPT, 1 1/4, 18 m³/h, FKM 032U7541
+Product details
+Gross weight	2.367 Kilogram
+Net weight	1.972 Kilogram
+Volume	6.846 Liter
+EAN	5702423045839
+Type	EV220B
+Product group	Solenoid valves
+Product Name Description	Solenoid valve
+Actuator	B
+Actuator size	13.5 mm
+Actuator size [in]	0.53 in
+Actuator system [mm]	13.5 mm
+Ambient temperature max. [°C]	80 °C
+Ambient temperature max. [°F]	176 °F
+Application	Open
+Approval	CE DNVGL-CG-0339 PED UA
+Body material	Brass
+CE mark	Yes
+China RoHS compliance	Yes with exemptions
+China RoHS exemption clause	7.3
+Connection Internal/External	Internal
+Connection material	Brass
+Connection size [in]	1 1/4
+Connection standard	ANSI/ASME B1.20.1
+Connection type	NPT
+Contains batteries	No
+Cv value [gal/min]	20.8 gal/min
+Differential pressure [bar] [max]	9.791 bar
+Differential pressure [bar] [min]	0.3 bar
+Differential pressure [psi] [max]	142 psi
+Differential pressure [psi] [min]	4.351 psi
+EEE category	5 small equipment (any external dimension < 50 cm)
+Est. time to close, water [ms]	2500 ms
+Est. time to open, water [ms]	1000 ms
+EU RoHS compliance	Yes with exemptions
+EU RoHS exemption clause	6(c)
+Flow direction	Single-flow
+Flow direction indicator	Embossed 1-way arrow
+Fluid Group	1
+Function	NC
+In scope of WEEE	Yes
+Kv value [m³/h]	18 m³/h
+Max media viscosity [cSt]	50 cSt
+Max. test pressure [bar]	20 bar
+Max. test pressure [psig]	290 psig
+Max. Working Pressure [bar]	12.4 bar
+Max. Working Pressure [psig]	180 psig
+Media recommendations	Oil,Comp.Air,Vacuum
+Media tolerance comments	Neutral media Water at max. 60°C/140 °F
+Medium temperature range [°C] [max]	100 °C
+Medium temperature range [°C] [min]	0 °C
+Medium temperature range [°F] [max]	212 °F
+Medium temperature range [°F] [min]	32 °F
+Number of ways	2/2
+Open/close equalizing orifice	Optional Equalization orifice
+Operation	Servo-operated (diaphragm)
+Orifice size [mm]	32 mm
+Orifice size fraction [in]	1 1/4 in
+Packing format	Single pack
+Parts Program name	EV220B 15 - 50
+Product accessories	Solenoid valve accessories
+Quantity per packing format	1 pc
+REACH Candidate List substances	Lead (CAS no. 7439-92-1)
+SCIP dossier no.	b8af40bc-3f7f-4177-bd55-c3503cccfc04
+SCIP dossier product name	EV220B 15-50 brass NC - solenoid valve
+Seal Material	FKM
+Serviceable	Solenoid valve spare parts
+Specification key	EV220B 32B N 114F NC000
+Type designation	EV220B 32

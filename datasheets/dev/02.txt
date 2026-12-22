@@ -1,0 +1,32 @@
+BAC50-134-2.2/2-C0-G1 Monobloc pump
+Data sheet
+Hydraulic data
+Minimum efficiency index (MEI)	≥ 0.7
+Maximum operating pressure PN	10 bar
+Min. fluid temperature Tmin	-15 °C
+Max. fluid temperature Tmax	90 °C
+Min. ambient temperature Tmin	-15 °C
+Max. ambient temperature Tmax	60 °C
+Motor data
+Mains connection	3~400 V, 50 Hz
+Number of poles	2
+Voltage tolerance	±10 %
+Motor efficiency class	IE3
+Rated power P2	2.2 kW
+Rated current IN	4.59 A
+Rated speed n	2890 1/min
+Power factor cos φ100	0.81
+Motor efficiency 50% ηM 50%	85.6 %
+Motor efficiency 75% ηM 75%	85.9 %
+Motor efficiency 100% ηM 100%	85.9 %
+Insulation class	F
+Protection class motor	IP55
+Materials
+Pump housing	Grey cast iron
+Impeller	PA6-GF30
+Shaft	Stainless steel
+Mechanical seal	BQ1EGG
+Lantern	Grey cast iron
+Installation dimensions
+Pipe connection, suction side DNs	Ø 60,3
+Pipe connection, discharge side DNd	Ø 60,3

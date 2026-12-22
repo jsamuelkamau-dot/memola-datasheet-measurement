@@ -1,0 +1,21 @@
+X-AXC 800-6-4 (B) (5,5kW)
+Technical Data
+400V 3~ 50Hz
+Nominal data
+Voltage (nominal)	400	V
+Frequency	50	Hz
+Phases	3~	
+Maximum current	10.9	A
+Impeller speed	1455	rpm
+Max. Temperature of transported air for 120 min	300	°C
+Temperature of transported air	max 55	°C
+Protection/Classification
+Enclosure class, motor	IP55	
+Insulation class	F	
+Ambient and duct temperature
+Permitted ambient temperature	max 55	°C
+Max. Power load	5500	W
+Dimensions and weights
+Weight	165	kg
+Others
+Motor type	AC	

@@ -1,0 +1,55 @@
+VALEGRO 1201H Recirculating Cooler
+Technical data for VALEGRO 1201H
+Dimensions and volumes
+Total dimensions (W × L × H)	36.5 x 52.5 x 61 cm
+Body dimensions (W × L × H)	36.5 x 47.5 x 60 cm
+Filling volume	4 ... 7 l
+Weight	43.3 kg
+Pump connection	M16x1 male
+Barbed fittings inner diameter	8/12 mm
+Temperature values
+Working temperature range	-20 ... 85 °C
+Temperature stability	±0.2 °C
+Temperature display resolution	0.1 °C
+Ambient temperature	+5 ... +40 °C
+Return flow temperature max.	+85 °C
+Performance values
+Heating capacity	2 kW
+Cooling capacity
+Medium: Ethanol
+°C	20	0	-10	-20
+kW 1	1.2	0.9	0.6	0.35
+Refrigerant	R290
+Global Warming Potential	3
+Filling weight	80 g
+Carbon dioxide equivalent	0.00024 t
+1 Performance specifications measured in accordance with DIN 12876. Cooling capacities up to 20 °C measured with ethanol; over 20 °C with thermal oil unless otherwise specified. Performance specifications apply at an ambient temperature of 20 °C. Performance values may differ with other bath fluids.
+Pump capacity flow rate	15 ... 23 l/min
+Pump capacity pressure	0.5 ... 1.1 bar
+Viscosity max.	50 cSt
+Power consumption	11 A
+Bath
+Bath tank	Stainless steel
+Cooling
+Cooling of compressor	1-stage Air
+Other
+Sound pressure level	42 ... 51 dB(A)
+Classification according to DIN12876-1	Classification I (NFL)
+IP Code according to IEC 60529	IP 21
+Pump function	Pressure Pump
+Pump type	Centrifugal Pump
+User Interface Language	English / German
+Electronics
+Interfaces	Ethernet optional / RS232 / USB
+Temperature control	PID3
+Temperature display	OLED
+Temperature setting	Touchscreen
+Electronic Timer h:min	00:00 ... 99:59
+Available voltage versions
+9612121.30005681	100-115V 50/60Hz (Nema N5-15 Plug) (R290)
+9612121.30005672	200-230V 50/60Hz (Multiple Plugs (EU / US)) (R290)
+9612121.30005673	200-230V 50/60Hz (UK Plug Type BS1363A) (R290)
+9612121.30005674	200-230V 50/60Hz (CH Plug Type T12 / 10A) (R290)
+9612121.30005675	200-230V 50/60Hz (CN Plug) (R290)
+Included in delivery
+2 Barbed fittings for tubing 8 and 12 mm ID. (Pump connections M16x1 male)

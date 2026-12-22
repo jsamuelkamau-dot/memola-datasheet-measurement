@@ -1,0 +1,38 @@
+Husky 1050 SS 25.4 mm (1 in.) NPT Pump, PP Centre Section, SS Seats, SS Balls & PTFE Diaphragm
+Technical Specifications
+Air Exhaust Port Size (in)	3/4
+Air Exhaust Port Thread Gender	Female
+Air Exhaust Port Thread Type	NPT
+Air Inlet Size (in)	1/2
+Air Inlet Thread Gender	Female
+Air Inlet Thread Type	NPT
+Application	Industrial
+Ball Material	316 Stainless Steel
+Centre Section Material	Polypropylene
+Diaphragm Material	PTFE/EPDM 2-Piece
+Diaphragm compatible material	PTFE
+Fluid Inlet Size (in)	1
+Fluid Inlet Size (mm)	25.4
+Fluid Inlet Thread Gender	Female
+Fluid Inlet Thread Type	NPT
+Fluid Outlet Size (in)	1
+Fluid Outlet Size (mm)	25.4
+Fluid Outlet Thread Gender	Female
+Fluid Outlet Thread Type	NPT
+Fluid Section Material	Stainless Steel
+Manifold Configuration	Centre Port, End Port
+Manifold O-Ring Material	PTFE
+Material	Stainless Steel
+Maximum Air Pressure (bar)	8.6
+Maximum Air Pressure (psi)	125
+Maximum Cycle Rate (CPM)	280
+Maximum Flow Rate (L/min)	189
+Maximum Fluid Pressure (bar)	8.6
+Maximum Fluid Pressure (psi)	125
+Maximum Solid Size (cm)	0.3175
+Maximum Solid Size (mm)	3.175
+Model	Husky
+Power Source	Air
+Seat Material	Stainless Steel
+Standards Met	ATEX, CE
+Type	Pneumatic diaphragm pump selector
