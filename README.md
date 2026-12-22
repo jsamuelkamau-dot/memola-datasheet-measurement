@@ -30,7 +30,7 @@ node measure.cjs final --misses
 
 1. Thirteen specification tables were collected from the public product pages of ten manufacturers. Every page, product and fetch time is in `SOURCES.md`.
 2. Before any program was run, a separate collector wrote down the expected label, value and unit of every row from the manufacturer's own table. Those are the `*.key.json` files.
-3. Four datasheets (`datasheets/dev`) were used to build the reader. The reader was then frozen. `reader.js` is that frozen file; its SHA-256 begins `ca837978356486c0`.
+3. Four datasheets (`datasheets/dev`) were used to build the reader. The reader was then frozen. `reader.js` is that frozen file.
 4. The other six manufacturers (`datasheets/final`, nine files) were run once. The reader had never seen them.
 5. A row counts as read only when the label, the number and the unit all match the key.
 6. For the offer check, one model's datasheet is recorded as the specification and its sibling model's datasheet is checked as the offer. The truth is the two keys. Three manufacturers have a sibling pair: Julabo, Danfoss and ABB (Baldor-Reliance).
